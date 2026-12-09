@@ -1,0 +1,42 @@
+:root{--ink:#0B0F14;--navy:#0B1A5C;--blue:#2F5BFF;--lime:#D4F53C;--ame:#A230A4;--ultra:#290087;--bg:#F5F7FB;--card:#fff;--tx:#0B0F14;--mu:#5b6575;--bd:#e3e7ef}
+@media(prefers-color-scheme:dark){:root{--bg:#0B0F14;--card:#111a2b;--tx:#fff;--mu:#9aa6bd;--bd:#223052}}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:'Be Vietnam Pro',Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:0 0 10px}
+.k{font-size:12px;color:var(--mu)}
+input,select,textarea,button{font:inherit;font-size:14px;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);max-width:100%}
+textarea{width:100%;min-height:90px}
+button{cursor:pointer;transition:transform .15s,box-shadow .15s}
+button:hover{transform:translateY(-1px)}
+button.p{background:linear-gradient(135deg,var(--blue),var(--ame));color:#fff;border:0;font-weight:600;box-shadow:0 6px 16px rgba(47,91,255,.3)}
+button.p:disabled{opacity:.6}
+button.no{background:#ffe3e3;color:#c0262d;border:0;font-weight:600}
+.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--ink);color:#fff;padding:12px 18px;position:sticky;top:0;z-index:5}
+.logo{font-weight:700;font-size:19px;margin-right:auto}.logo b{color:var(--lime)}
+.top select{background:#1a2438;color:#fff;border-color:#2b3a5c;max-width:280px}
+.top button{background:#1a2438;color:#fff;border-color:#2b3a5c}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 60px}
+.banner{background:linear-gradient(120deg,var(--ultra),var(--ame));color:#fff;border-radius:18px;padding:20px;margin-bottom:16px}
+.banner .k{color:#e6dcff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}.grid .card{margin:0}
+.tabs{overflow-x:auto;display:flex;background:#CAC5E5;border-radius:12px;padding:4px;margin:0 0 14px}
+.code{font-size:30px;font-weight:700;letter-spacing:6px;color:var(--blue)}.two3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tabs{overflow-x:auto}.tabs a{white-space:nowrap;flex:1 0 auto;padding-left:14px;padding-right:14px;flex:1;text-align:center;padding:9px;border-radius:9px;cursor:pointer;font-weight:600;font-size:14px;color:var(--ultra)}
+.tabs a.on{background:#fff;box-shadow:0 2px 8px rgba(41,0,135,.2)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:12px;overflow-x:auto}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row.sp{justify-content:space-between}
+form.g{display:grid;gap:10px;max-width:560px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;color:var(--mu);font-weight:500;font-size:12px;padding:8px;border-bottom:1px solid var(--bd)}td{padding:8px;border-bottom:1px solid var(--bd)}
+.tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:600;background:#e8edff;color:var(--blue)}
+.auth{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh}
+.aside{background:linear-gradient(150deg,var(--ultra),var(--ame));color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:center}
+.aside h2{font-size:32px;line-height:1.2;margin:16px 0 8px}.aside .logo{font-size:26px}
+.box{display:flex;flex-direction:column;gap:12px;justify-content:center;padding:28px;background:#F6FFE9;color:var(--ink);max-width:520px;width:100%;margin:auto}
+.box input,.box select{background:#fff;color:var(--ink);border-color:#CAC5E5}
+.box .k{color:#5b6575}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:20;display:flex;flex-direction:column;gap:8px;align-items:center}
+.t{background:var(--lime);color:var(--ink);padding:10px 18px;border-radius:99px;font-weight:600;max-width:90vw;font-size:14px}
+.t.err{background:#ffe3e3;color:#7a1218}
+.note{background:#F2E0A4;color:var(--ink);padding:12px 14px;border-radius:12px;font-size:14px;margin-bottom:12px}
+@media(max-width:760px){.two3{grid-template-columns:1fr}.auth{grid-template-columns:1fr}.aside{padding:24px;min-height:170px}.aside h2{font-size:22px}.two{grid-template-columns:1fr}}
